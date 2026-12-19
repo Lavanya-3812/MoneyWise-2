@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7657d5">
+  <meta name="description" content="MoneyWise helps you track pocket money, spending and savings goals in one friendly dashboard.">
+  <meta name="application-name" content="MoneyWise">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2718%27 fill=%27%237657d5%27/%3E%3Ctext x=%2732%27 y=%2745%27 fill=%27white%27 font-size=%2740%27 text-anchor=%27middle%27%3E%E2%82%B9%3C/text%3E%3C/svg%3E">
+  <title>MoneyWise — Make every rupee count</title>
+  <style>
+:root{--ink:#24213b;--muted:#89869d;--purple:#7657d5;--purple-dark:#6242c0;--lavender:#f0ebff;--line:#eeedf3;--surface:#fff;--bg:#faf9fd;--green:#259b72;--red:#e16e79;--shadow:0 10px 35px rgba(48,37,88,.055)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;font-size:14px}.app-shell{min-height:100vh}.sidebar{position:fixed;inset:0 auto 0 0;width:245px;background:#fff;border-right:1px solid var(--line);padding:30px 20px;display:flex;flex-direction:column;z-index:5}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:800 21px Manrope,sans-serif;letter-spacing:-.8px;margin:0 0 52px 5px}.brand-mark{width:34px;height:34px;border-radius:12px;background:var(--purple);color:#fff;display:grid;place-items:center;font-size:20px;box-shadow:0 5px 13px #7657d544}.side-label,.eyebrow{font-size:10px;letter-spacing:1.35px;font-weight:700;color:#a19db2;margin:0 0 10px}.side-label{margin-left:10px}.nav-links{display:grid;gap:7px}.nav-link{padding:12px 13px;border-radius:11px;text-decoration:none;color:#77738b;font-weight:600;display:flex;align-items:center;gap:12px;transition:.2s}.nav-link span{font-size:19px;width:20px;text-align:center}.nav-link:hover,.nav-link.active{background:var(--lavender);color:var(--purple)}.sidebar-bottom{margin-top:auto}.tip-card{background:linear-gradient(145deg,#f3efff,#fff1f3);border-radius:15px;padding:17px;margin-bottom:18px}.tip-icon{color:var(--purple);font-size:20px}.tip-card strong{display:block;margin:9px 0 5px;font:700 13px Manrope}.tip-card p{font-size:11px;line-height:1.6;color:#817b98;margin:0}.local-note{font-size:10px;color:#9995a8;margin:0 4px}.status-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#38b889;margin-right:5px}.main-content{margin-left:245px;max-width:1500px;padding:42px 48px 25px}.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:38px}.topbar h1{font:800 30px Manrope,sans-serif;letter-spacing:-1.2px;margin:0 0 5px}.wave{color:#f0b64e;font-size:24px}.subtitle{color:var(--muted);margin:0;font-size:13px}.primary-btn,.secondary-btn{border:0;border-radius:10px;padding:11px 16px;font:700 12px 'DM Sans';cursor:pointer;transition:.2s}.primary-btn{background:var(--purple);color:#fff;box-shadow:0 5px 13px #7657d52b}.primary-btn:hover{background:var(--purple-dark);transform:translateY(-1px)}.secondary-btn{background:var(--lavender);color:var(--purple)}.secondary-btn:hover{background:#e8e0ff}.section{margin-bottom:25px}.section-heading,.panel-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}.section-heading h2,.panel-heading h2{font:750 17px Manrope;margin:0;letter-spacing:-.35px}.period-pill,.tiny-label{font-size:10px;color:#918ca3;background:#fff;padding:7px 10px;border-radius:20px;border:1px solid var(--line)}.stats-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}.stat-card,.panel{background:var(--surface);border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow)}.stat-card{padding:19px 20px}.balance-card{background:linear-gradient(120deg,#7657d5,#9278e7);color:white;border:0}.stat-top{display:flex;justify-content:space-between;align-items:center;color:#8f8ba1;font-size:11px;font-weight:600}.balance-card .stat-top,.balance-card .stat-foot{color:#e5ddff}.stat-icon{width:28px;height:28px;border-radius:9px;background:#f4f1fb;display:grid;place-items:center;color:var(--purple);font-size:15px}.balance-card .stat-icon{background:#ffffff27;color:#fff}.income-icon{color:var(--green)}.expense-icon{color:var(--red)}.stat-value{font:800 25px Manrope;margin:14px 0 4px;letter-spacing:-.7px}.stat-foot{color:#aaa6b7;font-size:10px;margin:0}.dashboard-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:15px}.panel{padding:21px}.chart-layout{display:flex;align-items:center;gap:30px;min-height:166px}.donut-wrap{width:160px;min-width:160px;display:grid;place-items:center}.donut{width:150px;height:150px;border-radius:50%;background:conic-gradient(#eeeaf5 0 100%);display:grid;place-items:center;position:relative}.donut-hole{width:103px;height:103px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;flex-direction:column;z-index:1}.donut-hole strong{font:800 17px Manrope}.donut-hole span{font-size:10px;color:var(--muted);margin-top:3px}.legend{display:grid;gap:11px;flex:1;min-width:0}.legend-item{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:10px;color:#77738a}.legend-name{display:flex;align-items:center;gap:7px;min-width:0}.legend-name span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.legend-dot{width:8px;height:8px;border-radius:3px;flex:none}.legend-value{font-weight:700;color:var(--ink);white-space:nowrap}.empty-copy{font-size:11px;color:#a09bad;line-height:1.5}.goal-spark,.insight-spark{color:#dba94d;font-size:23px}.goal-name{font:700 14px Manrope;margin:23px 0 5px}.goal-amount{color:var(--muted);font-size:11px;margin:0 0 20px}.progress-track{height:8px;border-radius:20px;background:#f0edf7;overflow:hidden}.progress-fill{height:100%;width:0;background:linear-gradient(90deg,#8b70e3,#c2a7ff);border-radius:20px;transition:width .3s}.progress-labels{display:flex;justify-content:space-between;color:#9994a8;font-size:10px;margin-top:8px}.text-link{display:inline-block;color:var(--purple);text-decoration:none;font-size:11px;font-weight:700;margin-top:22px}.transactions-panel{padding-bottom:12px}.transaction-heading{margin-bottom:19px}.filters{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:16px}.search-box{display:flex;align-items:center;gap:7px;background:#faf9fc;border:1px solid var(--line);border-radius:8px;padding:0 10px;flex:1;min-width:170px;color:#999}.search-box input{border:0;background:transparent;outline:0;padding:9px 0;width:100%;font:11px 'DM Sans';color:var(--ink)}.filters select,.date-filter{border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px;color:#77738a;font:10px 'DM Sans';max-width:155px}.date-filter{display:flex;align-items:center;gap:5px}.date-filter input{border:0;outline:0;color:#77738a;font:10px 'DM Sans';width:112px}.clear-filter{border:0;background:none;color:var(--purple);font:700 10px 'DM Sans';cursor:pointer}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}th{text-align:left;color:#aaa6b7;font-size:9px;letter-spacing:.8px;font-weight:700;padding:11px 9px;border-bottom:1px solid var(--line)}td{padding:13px 9px;border-bottom:1px solid #f3f2f6;font-size:11px;color:#77738a}td:first-child{color:var(--ink);font-weight:600}.amount-income{color:var(--green);font-weight:700}.amount-expense{color:var(--red);font-weight:700}.category-tag{display:inline-block;padding:5px 8px;background:#f5f2fb;border-radius:6px;color:#8270b8;font-size:9px}.row-actions{display:flex;gap:5px}.icon-btn{border:0;background:#f6f4fa;color:#817b94;border-radius:6px;padding:5px 7px;cursor:pointer;font-size:10px}.icon-btn:hover{background:var(--lavender);color:var(--purple)}.empty-row{text-align:center;padding:28px;color:#aaa6b7}.result-count{font-size:10px;color:#aaa6b7;margin:10px 0 0}.lower-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.goal-form{display:grid;gap:13px}.goal-form label,.transaction-dialog form>label{display:grid;gap:6px;color:#77738a;font-size:10px;font-weight:600}.goal-form input,.transaction-dialog input:not([type=radio]),.transaction-dialog select{width:100%;border:1px solid var(--line);border-radius:8px;padding:10px 11px;outline:0;font:12px 'DM Sans';color:var(--ink);background:#fff}.goal-form input:focus,.transaction-dialog input:focus,.transaction-dialog select:focus{border-color:#ad9ae9;box-shadow:0 0 0 3px #7657d512}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.full-btn{width:100%}.form-hint{font-size:10px;color:#9994a8;margin:0;line-height:1.5}.alert-list{display:grid;gap:12px}.alert-item{display:flex;gap:10px;background:#faf9fd;border-radius:10px;padding:12px}.alert-bullet{color:var(--purple);font-size:16px}.alert-item strong{font-size:11px}.alert-item p{font-size:10px;color:#8d899d;line-height:1.5;margin:4px 0 0}.footer{border-top:1px solid var(--line);padding-top:17px;display:flex;justify-content:space-between;align-items:center;color:#aaa6b7;font-size:10px}.footer-dot{color:#d2c7f2;margin:0 4px}.footer-btn{border:0;background:none;color:#89849a;font:600 10px 'DM Sans';cursor:pointer;margin-left:12px}.footer-btn:hover{color:var(--purple)}.danger-text:hover{color:var(--red)}.transaction-dialog{border:0;border-radius:17px;padding:0;width:min(440px,calc(100% - 28px));box-shadow:0 20px 80px #25203c35}.transaction-dialog::backdrop{background:#211b37a6;backdrop-filter:blur(3px)}.transaction-dialog form{padding:25px;display:grid;gap:14px}.dialog-heading{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:3px}.dialog-heading h2{font:800 20px Manrope;margin:0}.close-btn{border:0;background:#f5f3f9;border-radius:8px;width:30px;height:30px;font-size:21px;color:#777;cursor:pointer}.type-field{border:0;padding:0;margin:0;display:flex;gap:8px;flex-wrap:wrap}.type-field legend{font-size:10px;color:#77738a;font-weight:600;margin-bottom:7px}.type-option input{position:absolute;opacity:0}.type-option span{display:block;border:1px solid var(--line);border-radius:8px;padding:9px 12px;color:#77738a;font-size:11px;cursor:pointer}.type-option input:checked+span{border-color:#b4a3eb;background:var(--lavender);color:var(--purple);font-weight:700}.optional{font-weight:400;color:#aaa}.dialog-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:4px}.form-error{color:#d34d60;font-size:11px;margin:0;min-height:0}
+.help-content{padding:25px;display:grid;gap:14px}.help-scroll{max-height:min(62vh,520px);overflow:auto;display:grid;gap:13px;padding-right:4px}.help-scroll section{background:#f8f6fc;border:1px solid var(--line);border-radius:10px;padding:12px}.help-scroll h3{font:700 12px Manrope;margin:0 0 5px;color:var(--ink)}.help-scroll p{font-size:11px;line-height:1.6;color:#77738a;margin:0}.header-actions{display:flex;align-items:center;gap:9px}.category-budget-row small{display:block;line-height:1.5}.category-budget-actions button{cursor:pointer}.limit-warning{color:var(--red)}
+.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#29243e;color:#fff;padding:11px 17px;border-radius:9px;font-size:11px;opacity:0;pointer-events:none;transition:.25s;z-index:20}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:1050px){.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sidebar{width:205px;padding:25px 15px}.main-content{margin-left:205px;padding:34px 27px}.dashboard-grid{grid-template-columns:1fr}.chart-layout{justify-content:flex-start}.goal-summary{min-height:220px}}
+@media(max-width:700px){.sidebar{position:sticky;top:0;width:100%;height:auto;padding:10px 14px;border-right:0;border-bottom:1px solid var(--line);display:block}.brand{margin:0 0 9px;font-size:18px}.brand-mark{width:29px;height:29px}.side-label,.sidebar-bottom{display:none}.nav-links{display:flex;overflow-x:auto;gap:4px}.nav-link{padding:8px 10px;font-size:10px;white-space:nowrap;gap:6px}.nav-link span{font-size:15px;width:auto}.main-content{margin:0;padding:25px 15px}.topbar{align-items:flex-start;gap:12px;margin-bottom:27px}.topbar h1{font-size:24px}.subtitle{font-size:11px;max-width:220px;line-height:1.5}.topbar>.primary-btn{font-size:10px;padding:10px 11px;white-space:nowrap}.stats-grid{grid-template-columns:1fr 1fr;gap:9px}.balance-card{grid-column:span 2}.stat-card{padding:15px}.stat-value{font-size:22px}.dashboard-grid,.lower-grid{grid-template-columns:1fr;gap:12px}.panel{padding:16px}.chart-layout{gap:15px}.donut-wrap{width:125px;min-width:125px}.donut{width:120px;height:120px}.donut-hole{width:83px;height:83px}.donut-hole strong{font-size:14px}.filters{gap:6px}.search-box{flex-basis:100%}.filters select{flex:1;max-width:none}.date-filter{flex:1;justify-content:space-between}.date-filter input{width:105px}.clear-filter{padding:8px}.transaction-heading h2,.panel-heading h2,.section-heading h2{font-size:15px}.footer{align-items:flex-start;gap:10px;flex-direction:column}.footer-btn{margin:0 12px 0 0}.form-row{grid-template-columns:1fr 1fr}}
+@media(max-width:380px){.nav-link{padding:7px 8px}.nav-link span{display:none}.chart-layout{flex-direction:column}.legend{width:100%}.form-row{grid-template-columns:1fr}}
+
+  
+/* MoneyWise interaction layer */
+:root{--ease:cubic-bezier(.2,.75,.25,1)}
+body{transition:background .25s,color .25s}
+.stat-card,.panel{transition:transform .22s var(--ease),box-shadow .22s var(--ease),border-color .22s}
+.stat-card:hover,.panel:hover{box-shadow:0 15px 38px rgba(48,37,88,.09)}
+.stat-card:not(.balance-card):hover{transform:translateY(-3px)}
+.panel{animation:rise-in .55s var(--ease) both}
+.stat-card{animation:rise-in .5s var(--ease) both}
+.stat-card:nth-child(2){animation-delay:.05s}.stat-card:nth-child(3){animation-delay:.1s}.stat-card:nth-child(4){animation-delay:.15s}
+@keyframes rise-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.header-actions{display:flex;align-items:center;gap:10px}
+.theme-toggle{width:40px;height:40px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--purple);font-size:18px;cursor:pointer;transition:.2s}
+.theme-toggle:hover{background:var(--lavender);transform:rotate(-10deg)}
+.budget-panel{background:linear-gradient(110deg,#fff 0%,#fbf9ff 65%,#f4efff 100%)}
+.budget-icon{font-size:25px;color:var(--purple)}
+.budget-content{display:grid;grid-template-columns:1.1fr 1.5fr auto;align-items:center;gap:25px}
+.budget-spent{font:800 25px Manrope;margin:0 0 5px;letter-spacing:-.6px}
+.budget-spent span{font:500 11px 'DM Sans';color:var(--muted);letter-spacing:0}
+.budget-caption{font-size:11px;color:var(--muted);margin:0;line-height:1.5}
+.budget-track{height:10px}
+.budget-track .progress-fill{background:linear-gradient(90deg,#8b70e3,#c2a7ff)}
+.budget-track .progress-fill.over-budget{background:linear-gradient(90deg,#e16e79,#f3a0a8)}
+.toast{box-shadow:0 8px 25px #211b3730}
+.primary-btn:active,.secondary-btn:active,.theme-toggle:active{transform:scale(.97)}
+.nav-link{transition:background .2s,color .2s,transform .2s}
+.nav-link:active{transform:scale(.97)}
+.transaction-dialog[open]{animation:dialog-in .2s var(--ease)}
+@keyframes dialog-in{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+tr{transition:background .15s}
+tbody tr:hover{background:#fbfaff}
+.empty-row{white-space:normal}
+body.dark-mode{--ink:#f2efff;--muted:#aaa5bd;--line:#353047;--surface:#211e2e;--bg:#171522;--lavender:#332b4d;--shadow:0 10px 35px rgba(0,0,0,.16);color:var(--ink)}
+body.dark-mode .sidebar,body.dark-mode .stat-card:not(.balance-card),body.dark-mode .panel,body.dark-mode .transaction-dialog{background:#211e2e;border-color:#353047;color:var(--ink)}
+body.dark-mode .brand,body.dark-mode td:first-child,body.dark-mode .legend-value,body.dark-mode .goal-name,body.dark-mode .budget-spent{color:var(--ink)}
+body.dark-mode .nav-link{color:#aaa5bd}
+body.dark-mode .nav-link:hover,body.dark-mode .nav-link.active{background:#332b4d;color:#c7b8ff}
+body.dark-mode .tip-card{background:linear-gradient(145deg,#302744,#34252f)}
+body.dark-mode .tip-card p,body.dark-mode .local-note,body.dark-mode td{color:#aaa5bd}
+body.dark-mode .period-pill,body.dark-mode .tiny-label,body.dark-mode .theme-toggle,body.dark-mode .search-box,body.dark-mode .filters select,body.dark-mode .date-filter,body.dark-mode .icon-btn{background:#292538;border-color:#3a354c;color:#c8c2d8}
+body.dark-mode .search-box input,body.dark-mode .date-filter input{color:var(--ink)}
+body.dark-mode .donut-hole{background:#211e2e}
+body.dark-mode .budget-panel{background:linear-gradient(110deg,#211e2e,#2b2540)}
+body.dark-mode .alert-item{background:#292538}
+body.dark-mode .goal-form input,body.dark-mode .transaction-dialog input:not([type=radio]),body.dark-mode .transaction-dialog select{background:#292538;border-color:#3a354c;color:var(--ink)}
+body.dark-mode th,body.dark-mode td{border-color:#353047}
+body.dark-mode .footer{border-color:#353047}
+body.dark-mode .transaction-dialog::backdrop{background:#090812bb}
+@media(max-width:850px){.budget-content{grid-template-columns:1fr 1fr}.budget-content>button{grid-column:1/-1;width:100%}}
+@media(max-width:700px){.header-actions{gap:7px}.theme-toggle{width:36px;height:36px}.budget-content{grid-template-columns:1fr;gap:14px}.budget-content>button{grid-column:auto}.budget-spent{font-size:23px}.budget-panel{padding:17px}.topbar{align-items:center}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+  
+/* Rewards and coach */
+.reward-icon{font-size:24px}
+.streak-number{font:800 38px Manrope;color:var(--purple);letter-spacing:-1px;margin:16px 0 3px}
+.streak-number span{font:600 13px 'DM Sans';color:var(--muted);letter-spacing:0}
+.coach-copy,.coach-intro{font-size:11px;line-height:1.6;color:var(--muted);margin:0 0 15px}
+.streak-dots{display:flex;gap:7px;margin:17px 0;flex-wrap:wrap}
+.streak-day{width:29px;height:29px;border-radius:9px;background:#f1eef7;color:#aaa4b9;display:grid;place-items:center;font-size:10px;font-weight:700}
+.streak-day.clear{background:#e4f6ef;color:#21855f}
+.streak-day.spent{background:#fff0f0;color:#cf6873}
+.badge-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.milestone{border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;align-items:center;gap:10px;min-width:0;background:#fff}
+.milestone.locked{opacity:.55;background:#faf9fc}
+.milestone-icon{width:34px;height:34px;flex:none;border-radius:11px;background:#f3efff;display:grid;place-items:center;font-size:18px}
+.milestone strong{display:block;font-size:10px}
+.milestone small{display:block;font-size:9px;color:var(--muted);margin-top:3px;line-height:1.4}
+.coach-panel{background:linear-gradient(120deg,#fff,#fbf8ff)}
+.coach-avatar{width:34px;height:34px;border-radius:12px;background:var(--lavender);color:var(--purple);display:grid;place-items:center;font-size:20px}
+.coach-message{background:#f7f4ff;border:1px solid #eee7ff;border-radius:12px;padding:16px;color:#51456f;font-size:12px;line-height:1.7;margin:12px 0}
+.coach-message strong{color:#6d4cc6}
+body.dark-mode .milestone{background:#292538;border-color:#3a354c}
+body.dark-mode .milestone.locked{background:#242131}
+body.dark-mode .streak-day{background:#302b3e;color:#aaa5bd}
+body.dark-mode .streak-day.clear{background:#1e4239;color:#8cdbba}
+body.dark-mode .streak-day.spent{background:#482d38;color:#f0a0aa}
+body.dark-mode .coach-panel{background:linear-gradient(120deg,#211e2e,#2b2540)}
+body.dark-mode .coach-message{background:#302943;border-color:#44385f;color:#ddd4f5}
+@media(max-width:420px){.badge-grid{grid-template-columns:1fr}.streak-day{width:27px;height:27px}}
+
+
+.reports-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.report-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.report-mini{padding:14px;border-radius:12px;background:#f7f4ff;display:grid;gap:6px}
+.report-mini span,.report-detail{font-size:10px;color:var(--muted)}
+.report-mini strong{font:800 21px Manrope;color:var(--ink)}
+.report-mini small{font-size:9px;color:var(--muted)}
+.report-detail{display:flex;justify-content:space-between;padding:9px 2px;border-top:1px solid var(--line)}
+.report-detail strong{color:var(--ink);font-size:11px}
+.category-budget-list{display:grid;gap:9px;margin-bottom:12px}
+.category-budget-row{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center}
+.category-budget-row strong{font-size:10px}.category-budget-row small{display:block;color:var(--muted);font-size:9px;margin-top:3px}
+.category-budget-actions{display:flex;gap:5px}
+.category-budget-actions button{border:0;background:var(--lavender);color:var(--purple);border-radius:7px;padding:6px 8px;font-size:9px;cursor:pointer}
+.category-budget-track{grid-column:1/-1;height:6px;background:#f0edf7;border-radius:20px;overflow:hidden}
+.category-budget-track span{display:block;height:100%;background:linear-gradient(90deg,#8b70e3,#c2a7ff);border-radius:20px}
+body.dark-mode .report-mini{background:#302943}body.dark-mode .report-mini strong{color:var(--ink)}
+@media(max-width:700px){.reports-grid{grid-template-columns:1fr}}
+
+/* MoneyWise competition polish */
+:root{--ink:#25213c;--muted:#6c6581;--purple:#6944d5;--purple-dark:#5334b9;--lavender:#eee8ff;--line:#e6e2ef;--bg:#f5f2fa;--green:#167854;--red:#b83d54;--shadow:0 7px 25px rgba(53,40,96,.065)}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 85% 0,#e9e0ff 0,transparent 28%),var(--bg)}
+h1,h2,h3,.brand,.stat-value,.budget-spent,.report-mini strong,.goal-name,.streak-number{font-family:system-ui,-apple-system,"Segoe UI",sans-serif!important}
+.sidebar{background:linear-gradient(180deg,#fff,#f9f7ff)}
+.topbar{margin-bottom:22px}.topbar h1{font-size:34px}.topbar .subtitle{font-size:14px}.eyebrow,.side-label{color:var(--muted);letter-spacing:.8px}
+.welcome-strip{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 20px;margin:0 0 22px;background:linear-gradient(120deg,#e7ddff,#e2f9f1);border:1px solid #dcd0fa;border-radius:16px;color:#35265b}
+.welcome-strip strong{font-size:15px}.welcome-strip p{margin:4px 0 0;font-size:12px;line-height:1.5}.welcome-strip button{background:#fff;flex:none}
+body.dark-mode .welcome-strip{background:linear-gradient(120deg,#392c58,#253c38);border-color:#554371;color:#fff}
+.balance-card{background:linear-gradient(125deg,#5835c7,#8258e7 70%,#a98bfa);overflow:hidden;position:relative}
+.balance-card:after{content:"";position:absolute;border:24px solid #ffffff17;border-radius:50%;width:110px;height:110px;right:-52px;bottom:-72px;pointer-events:none}
+.stat-card:nth-child(2) .stat-icon{background:#ddf8ea}.stat-card:nth-child(3) .stat-icon{background:#ffe5e8}.stat-card:nth-child(4) .stat-icon{background:#fff0c8;color:#805414}
+.stat-value{font-size:26px;overflow-wrap:anywhere}.stat-top,.stat-foot,.legend-item,.goal-amount,.progress-labels,.result-count,.form-hint,.coach-intro,.coach-copy{font-size:12px;color:var(--muted)}
+.balance-card .stat-top,.balance-card .stat-foot{color:#f2ecff}.panel h2{font-size:17px}.panel,.stat-card{border-radius:19px}
+.legend-item{align-items:flex-start}.legend-name span:last-child{white-space:normal;overflow-wrap:anywhere}.legend-value{font-size:12px;text-align:right;white-space:normal}
+.primary-btn,.secondary-btn,.goal-form input,.transaction-dialog input:not([type=radio]),.transaction-dialog select,.filters select,.date-filter,.search-box input,.clear-filter,.footer-btn{font:600 13px system-ui,sans-serif}
+.primary-btn,.secondary-btn,.theme-toggle,.icon-btn,.category-budget-actions button,.clear-filter{min-height:44px}
+.primary-btn,.secondary-btn{border-radius:12px}.primary-btn:focus-visible,.secondary-btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b59aff;outline-offset:3px}
+.goal-form label,.transaction-dialog form>label,.type-field legend{font-size:13px;color:var(--muted)}.goal-form input,.transaction-dialog input:not([type=radio]),.transaction-dialog select{min-height:46px}.type-option span{min-height:44px;display:flex;align-items:center;font-size:13px}.type-option input:focus-visible+span{outline:3px solid #b59aff}
+.goal-summary .goal-name{font-size:20px;overflow-wrap:anywhere}.progress-track{height:13px}
+.goal-preview{border:1px solid #ded3fd;background:#f3edff;padding:13px;border-radius:12px;line-height:1.55;color:#5238a5;font-size:13px}
+.quick-dates,.coach-topics,.goal-actions{display:flex;gap:8px;flex-wrap:wrap}.goal-actions .primary-btn{flex:1;min-width:120px}.goal-actions .secondary-btn{flex:none}.quick-dates button,.coach-topics button{border:1px solid var(--line);border-radius:20px;padding:9px 12px;min-height:42px;background:var(--surface);color:var(--purple);font:600 12px system-ui;cursor:pointer}.coach-topics button[aria-pressed="true"]{background:var(--purple);color:white;border-color:var(--purple)}
+.form-error{font-size:13px;color:var(--red);line-height:1.5}.form-error:empty{display:none}.alert-item{padding:15px;border-left:3px solid #bdaafa;background:#f6f2ff}.alert-item strong{font-size:13px;color:var(--ink)}.alert-item p{font-size:12px;color:var(--muted)}
+.notifications-btn{position:relative;font-size:17px}.notifications-btn span{position:absolute;right:-6px;top:-5px;font-size:10px;background:#f3a13e;color:#38210b;border:2px solid var(--surface);width:20px;height:20px;display:grid;place-items:center;border-radius:50%}
+.notice-body{display:grid;gap:9px;max-height:58vh;overflow:auto}.notice-body p,.confirm-copy{font-size:14px;line-height:1.65;margin:0;color:var(--muted)}.notice-body .alert-item{margin:0}
+.toast{bottom:22px;max-width:min(92vw,560px);width:max-content;display:flex;align-items:center;gap:12px;font-size:13px;line-height:1.45;padding:13px 16px;border-radius:14px;pointer-events:none}.toast.show{pointer-events:auto}.toast button{background:#fff;border:0;color:#5835c7;font-weight:700;border-radius:8px;padding:9px;cursor:pointer}
+.trend-heading{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:12px;margin-top:16px}.trend-heading span{color:var(--muted);font-size:11px}.trend-key{width:8px;height:8px;display:inline-block;border-radius:2px;margin:0 3px}.income-key,.trend-in{background:#39a77c}.expense-key,.trend-out{background:#8a68e4}
+.weekly-trend{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:12px}.trend-day{text-align:center;min-width:0;color:var(--muted);font-size:10px}.trend-bars{display:flex;align-items:end;justify-content:center;gap:4px;height:72px;border-bottom:1px solid var(--line);margin-bottom:6px}.trend-bars span{max-width:13px;width:38%;border-radius:5px 5px 0 0;transition:height .3s}
+.report-mini span,.report-detail,.report-mini small,.category-budget-row small,.category-budget-row strong,.milestone small,.milestone strong{font-size:12px}.category-budget-actions button{font:600 12px system-ui;padding:8px 12px}.coach-message{font-size:14px}.milestone{padding:12px}
+td{font-size:13px}th{font-size:11px}td:first-child{max-width:240px;white-space:normal;overflow-wrap:anywhere}.category-tag{font-size:11px}.icon-btn{font:600 12px system-ui;padding:8px 10px}.filters select{min-height:42px}.date-filter input{min-height:30px;font-size:12px}.search-box input{min-height:42px}
+.help-scroll h3,.help-scroll p{font-size:13px}.transaction-dialog{max-height:92dvh;overflow:auto}.dialog-actions button{min-height:44px}
+body.dark-mode{--muted:#c2bbd5;--purple:#b49aff;--red:#ff9cab;--green:#84dbb5;background:#171522}
+body.dark-mode .primary-btn,body.dark-mode .coach-topics button[aria-pressed="true"]{background:#7853d5;color:white}
+body.dark-mode .goal-preview{background:#332b4d;border-color:#4c4167;color:#e3d7ff}
+body.dark-mode .stat-top,body.dark-mode .stat-foot,body.dark-mode .alert-item p,body.dark-mode .help-scroll p,body.dark-mode .goal-form label,body.dark-mode .transaction-dialog form>label{color:var(--muted)}
+body.dark-mode .help-scroll section,body.dark-mode .type-option span,body.dark-mode .category-tag{background:#292538;color:var(--muted)}
+body.dark-mode tbody tr:hover{background:#292538}body.dark-mode .coach-message strong{color:#d8c9ff}
+[hidden]{display:none!important}
+@media(max-width:1050px){.reports-grid{grid-template-columns:1fr}}
+@media(max-width:700px){html{scroll-padding-top:112px}.sidebar{padding:10px 12px}.nav-link{min-height:42px;font-size:12px}.topbar{flex-wrap:wrap;align-items:center;gap:14px}.topbar h1{font-size:27px}.topbar .subtitle{max-width:none;font-size:13px}.header-actions{width:100%;flex-wrap:wrap}.header-actions #open-add-top{flex:1;min-width:130px}.theme-toggle{width:44px;height:44px}.welcome-strip{padding:14px;align-items:flex-start}.welcome-strip button{font-size:12px}.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stat-value{font-size:23px}.stat-card{min-width:0}.savings-stat-card{grid-column:span 2}.chart-layout{flex-wrap:wrap;justify-content:center}.legend{min-width:150px;flex:1}.form-row{grid-template-columns:1fr}.date-filter{min-width:0}.date-filter input{width:120px;min-width:0}.table-wrap{overflow:visible}table,tbody{display:block;white-space:normal}thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}td{border:0;padding:3px;max-width:none;min-width:0}td:first-child{grid-column:1;grid-row:1}td:nth-child(2){grid-column:1;grid-row:2}td:nth-child(3){grid-column:1;grid-row:3}td:nth-child(4){grid-column:2;grid-row:1;text-align:right}td:nth-child(5){grid-column:2;grid-row:2 / span 2}.row-actions{flex-wrap:wrap;justify-content:flex-end}.empty-row{grid-column:1/-1;grid-row:auto!important}.budget-spent{overflow-wrap:anywhere}.footer div{display:flex;flex-wrap:wrap;gap:8px}.footer-btn{min-height:42px}.toast{bottom:16px}.report-mini strong{overflow-wrap:anywhere}}
+@media(max-width:380px){.welcome-strip{flex-direction:column}.welcome-strip button{width:100%}.chart-layout{flex-direction:column}.legend{width:100%}.nav-link span{display:none}.stat-value{font-size:21px}}
+
+.budget-controls{display:flex;gap:8px;flex-wrap:wrap}@media(max-width:850px){.budget-controls{grid-column:1/-1}.budget-controls button:first-child{flex:1}}@media(max-width:700px){.budget-controls{grid-column:auto}}
+</style>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="MoneyWise home">
+        <span class="brand-mark">₹</span><span>MoneyWise</span>
+      </a>
+      <p class="side-label">WORKSPACE</p>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="nav-link active" href="#dashboard"><span>▦</span> Dashboard</a>
+        <a class="nav-link" href="#transactions"><span>⇄</span> Transactions</a>
+        <a class="nav-link" href="#goals"><span>◎</span> Savings goals</a>
+        <a class="nav-link" href="#insights"><span>✦</span> Insights</a>
+        <a class="nav-link" href="#reports"><span>▤</span> Reports</a>
+          <a class="nav-link" href="#rewards"><span>🏅</span> Rewards</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="tip-card">
+          <span class="tip-icon">✦</span>
+          <strong>Small steps add up.</strong>
+          <p>Every rupee you track is a rupee you understand better.</p>
+        </div>
+        <p class="local-note"><span class="status-dot"></span> Your data is saved on this device</p>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow" id="today-label">YOUR MONEY, YOUR PLAN</p>
+          <h1>Good day! <span class="wave">✦</span></h1>
+          <p class="subtitle">Track your money. Make space for your next big goal.</p>
+        </div>
+        <div class="header-actions">
+          <button class="secondary-btn" id="open-help" type="button" aria-label="How to use MoneyWise">? Help</button>
+          <button class="theme-toggle notifications-btn" id="open-notifications" type="button" aria-label="Open smart notifications" title="Smart notifications">🔔<span id="notification-count" aria-hidden="true">0</span></button>
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle appearance">☾</button>
+          <button class="primary-btn" id="open-add-top">＋ Add transaction</button>
+        </div>
+      </header>
+
+      <section class="welcome-strip" id="welcome-strip"><div><strong>New to MoneyWise? ✨</strong><p>Explore with fictional demo data, or add your first entry.</p></div><button class="secondary-btn" id="demo-top" type="button">Try demo data</button></section>
+      <section class="section" id="dashboard">
+        <div class="section-heading">
+          <div><p class="eyebrow">OVERVIEW</p><h2>Your snapshot</h2></div>
+          <span class="period-pill">All-time summary</span>
+        </div>
+        <div class="stats-grid">
+          <article class="stat-card balance-card">
+            <div class="stat-top"><span>Current balance</span><span class="stat-icon">₹</span></div>
+            <p class="stat-value" id="balance-value">₹0</p>
+            <p class="stat-foot">Income minus expenses</p>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>Total received</span><span class="stat-icon income-icon">↙</span></div>
+            <p class="stat-value" id="income-value">₹0</p>
+            <p class="stat-foot">Money coming in</p>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>Total spent</span><span class="stat-icon expense-icon">↗</span></div>
+            <p class="stat-value" id="expense-value">₹0</p>
+            <p class="stat-foot">Money going out</p>
+          </article>
+          <article class="stat-card savings-stat-card">
+            <div class="stat-top"><span>Savings progress</span><span class="stat-icon">◎</span></div>
+            <p class="stat-value" id="savings-value">0%</p>
+            <p class="stat-foot" id="savings-foot">Set a goal to begin</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="dashboard-grid section">
+        <article class="panel chart-panel">
+          <div class="panel-heading"><div><p class="eyebrow">WHERE IT GOES</p><h2>Spending by category</h2></div><span class="tiny-label">Expenses only</span></div>
+          <div class="chart-layout">
+            <div class="donut-wrap"><div class="donut" id="donut-chart"><div class="donut-hole"><strong id="donut-total">₹0</strong><span>spent</span></div></div></div>
+            <div class="legend" id="chart-legend"><p class="empty-copy">Your category breakdown will appear here.</p></div>
+          </div>
+        </article>
+        <article class="panel goal-summary">
+          <div class="panel-heading"><div><p class="eyebrow">LOOKING AHEAD</p><h2>Savings goal</h2></div><span class="goal-spark">✧</span></div>
+          <p class="goal-name" id="summary-goal-name">No goal set yet</p>
+          <p class="goal-amount" id="summary-goal-amount">Set a target to get started.</p>
+          <div class="progress-track" id="goal-progress-track" role="progressbar" aria-label="Estimated savings goal progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="progress-fill" id="summary-progress"></div></div>
+          <div class="progress-labels"><span id="summary-progress-percent">0% saved</span><span id="summary-progress-remaining">₹0 to go</span></div>
+          <p class="form-hint" id="goal-deadline"></p><a class="text-link" href="#goals">Manage savings goal →</a>
+        </article>
+      </section>
+
+      <section class="section panel transactions-panel" id="transactions">
+        <div class="panel-heading transaction-heading">
+          <div><p class="eyebrow">YOUR ACTIVITY</p><h2>Transaction history</h2></div>
+          <button class="secondary-btn" id="open-add-list">＋ Add new</button>
+        </div>
+        <div class="filters">
+          <label class="search-box"><span>⌕</span><input id="search-input" type="search" placeholder="Search notes or categories" aria-label="Search transactions"></label>
+          <select id="category-filter" aria-label="Filter by category"><option value="">All categories</option></select>
+          <label class="date-filter"><span>From</span><input id="date-from" type="date" aria-label="Start date"></label>
+          <label class="date-filter"><span>To</span><input id="date-to" type="date" aria-label="End date"></label>
+          <button class="clear-filter" id="clear-filters">Clear</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>TRANSACTION</th><th>DATE</th><th>CATEGORY</th><th>AMOUNT</th><th>ACTIONS</th></tr></thead>
+            <tbody id="transaction-rows"><tr><td colspan="5" class="empty-row">No transactions yet. Add your first entry!</td></tr></tbody>
+          </table>
+        </div>
+        <p class="form-error" id="filter-error" role="alert"></p><p class="result-count" id="result-count">0 transactions</p><p class="form-hint" id="filtered-totals"></p>
+      </section>
+
+      <section class="lower-grid section">
+        <article class="panel goal-panel" id="goals">
+          <div class="panel-heading"><div><p class="eyebrow">MAKE IT HAPPEN</p><h2>Your savings goal</h2></div><span class="goal-spark">◎</span></div>
+          <form id="goal-form" class="goal-form" novalidate>
+            <label>What are you saving for?<input id="goal-name" type="text" maxlength="50" placeholder="e.g. A new book" required></label>
+            <div class="form-row">
+              <label>Target amount (₹)<input id="goal-target" type="number" min="0.01" max="9999999.99" step="0.01" inputmode="decimal" placeholder="2000" required></label>
+              <label>Target date<input id="goal-date" type="date" required></label>
+            </div>
+            <div class="quick-dates" aria-label="Quick target dates"><button type="button" data-days="7">In 7 days</button><button type="button" data-days="30">In 30 days</button><button type="button" data-days="90">In 90 days</button></div>
+            <div class="goal-preview" id="goal-preview" aria-live="polite">Enter a target and date to preview your daily savings plan.</div>
+            <p class="form-error" id="goal-error" role="alert"></p>
+            <div class="goal-actions"><button class="primary-btn full-btn" id="save-goal" type="submit">Save my goal</button><button class="secondary-btn" type="button" id="remove-goal" hidden>Remove goal</button></div>
+            <p class="form-hint" id="goal-status" aria-live="polite">Set a goal to see your savings plan.</p>
+          </form>
+        </article>
+        <article class="panel insights-panel" id="insights">
+          <div class="panel-heading"><div><p class="eyebrow">A LITTLE GUIDANCE</p><h2>Smart insights</h2></div><span class="insight-spark">✦</span></div>
+          <div class="alert-list" id="smart-alerts" aria-live="polite">
+            <div class="alert-item"><span class="alert-bullet">✦</span><div><strong>Your money, made clearer</strong><p>Add transactions to receive insights based on your activity.</p></div></div>
+          </div>
+        </article>
+      </section>
+
+
+      <section class="section panel budget-panel" id="budget">
+        <div class="panel-heading">
+          <div><p class="eyebrow">OVERALL MONTHLY PLAN</p><h2>Your total monthly spending limit</h2></div>
+          <span class="budget-icon">◷</span>
+        </div>
+        <div class="budget-content">
+          <div>
+            <p class="budget-spent" id="budget-spent">₹0 <span>spent this month</span></p>
+            <p class="budget-caption" id="budget-caption">Set a monthly limit to keep your spending in view.</p>
+          </div>
+          <div class="budget-progress-wrap">
+            <div class="progress-track budget-track"><div class="progress-fill" id="budget-progress"></div></div>
+            <div class="progress-labels"><span id="budget-percent">No limit set</span><span id="budget-remaining">—</span></div>
+          </div>
+          <div class="budget-controls"><button class="secondary-btn" id="set-budget" type="button">＋ Set monthly limit</button> <button type="button" id="remove-budget" class="secondary-btn" hidden>Remove</button></div>
+        </div>
+      </section>
+
+      <section class="section reports-grid" id="reports">
+        <article class="panel report-panel">
+          <div class="panel-heading"><div><p class="eyebrow">YOUR MONEY AT A GLANCE</p><h2>Weekly & monthly report</h2></div><span class="tiny-label">Live summary</span></div>
+          <div class="report-cards">
+            <div class="report-mini"><span>This week</span><strong id="week-expense">₹0</strong><small id="week-range">Last 7 days</small></div>
+            <div class="report-mini"><span>This month</span><strong id="month-expense">₹0</strong><small id="month-range">Current month</small></div>
+          </div>
+          <div class="report-detail"><span>Income this month</span><strong id="month-income">₹0</strong></div>
+          <div class="report-detail"><span>Net this month</span><strong id="month-net">₹0</strong></div>
+          <div class="trend-heading"><strong>Last 7 days</strong><span><i class="trend-key income-key"></i> In <i class="trend-key expense-key"></i> Out</span></div><div id="weekly-trend" class="weekly-trend" aria-label="Daily money received and spent over the last 7 days"></div>
+        </article>
+        <article class="panel category-budget-panel" id="category-budgets">
+          <div class="panel-heading"><div><p class="eyebrow">OPTIONAL CATEGORY PLANS</p><h2>Category-specific limits</h2></div><span class="tiny-label">Monthly</span></div>
+          <div id="category-budget-list" class="category-budget-list"></div>
+          <p class="form-hint">These are separate from your overall monthly limit. Set a limit for each category using its Set button. You can change or remove them anytime.</p>
+        </article>
+      </section>
+
+      <section class="lower-grid section">
+        <article class="panel streak-panel" id="rewards">
+          <div class="panel-heading"><div><p class="eyebrow">BUILD A HABIT</p><h2>Your no-spend streak</h2></div><span class="reward-icon">🔥</span></div>
+          <div class="streak-number" id="streak-number">0 <span>days</span></div>
+          <p class="coach-copy" id="streak-copy">Your streak starts when you have a day without recorded expenses.</p>
+          <div class="streak-dots" id="streak-dots" aria-label="Recent no-spend days"></div>
+          <p class="form-hint">A no-spend day means no expense entries recorded for that calendar day. It is a tracking habit, not a target to avoid necessary spending.</p>
+        </article>
+        <article class="panel badges-panel">
+          <div class="panel-heading"><div><p class="eyebrow">LITTLE WINS</p><h2>Your milestones</h2></div><span class="reward-icon">🏆</span></div>
+          <div class="badge-grid" id="badge-grid"></div>
+        </article>
+      </section>
+
+      <section class="section panel coach-panel" id="money-coach">
+        <div class="panel-heading"><div><p class="eyebrow">PERSONALISED GUIDANCE</p><h2>MoneyWise coach</h2></div><span class="coach-avatar">✦</span></div>
+        <p class="coach-intro">A practical coach based on the transactions and goals saved in this browser.</p>
+        <div class="coach-message" id="coach-message" aria-live="polite">Add a few entries and I'll help you spot a useful next step.</div>
+        <div class="coach-topics" aria-label="Choose a coaching topic"><button type="button" data-topic="auto" aria-pressed="true">For you</button><button type="button" data-topic="goal" aria-pressed="false">Goal plan</button><button type="button" data-topic="spending" aria-pressed="false">Spending</button><button type="button" data-topic="budget" aria-pressed="false">Budget</button></div>
+        <p class="form-hint">This is an on-device, rule-based money coach, not a connected generative AI service. Your financial entries stay in your browser.</p>
+      </section>
+
+      <footer class="footer">
+        <span>MoneyWise <span class="footer-dot">•</span> Make every rupee count.</span>
+        <div><button id="export-data" class="footer-btn">Export CSV ↓</button><button id="backup-data" class="footer-btn">Backup JSON ↓</button><button id="restore-data" class="footer-btn">Restore backup ↑</button><input id="restore-file" type="file" accept=".json,application/json" hidden><button id="load-demo" class="footer-btn">Load demo data</button><button id="reset-data" class="footer-btn danger-text">Clear all data</button></div>
+      </footer>
+    </main>
+  </div>
+
+  <dialog id="transaction-dialog" class="transaction-dialog" aria-labelledby="dialog-title">
+    <form id="transaction-form" novalidate>
+      <div class="dialog-heading"><div><p class="eyebrow">MONEYWISE ENTRY</p><h2 id="dialog-title">Add transaction</h2></div><button type="button" class="close-btn" id="close-dialog" aria-label="Close">×</button></div>
+      <label>Date<input id="transaction-date" type="date" required></label>
+      <fieldset class="type-field"><legend>Money in or out?</legend><label class="type-option"><input type="radio" name="type" value="income" checked><span>↙ Money in</span></label><label class="type-option"><input type="radio" name="type" value="expense"><span>↗ Money out</span></label></fieldset>
+      <label>Category<select id="transaction-category" required></select></label>
+      <label>Amount (₹)<input id="transaction-amount" type="number" min="0.01" max="9999999.99" step="0.01" inputmode="decimal" placeholder="e.g. 150" required></label>
+      <label>Note <span class="optional">(optional)</span><input id="transaction-note" type="text" maxlength="80" placeholder="What was it for?"></label>
+      <p class="form-error" id="transaction-error" role="alert"></p>
+      <div class="dialog-actions"><button type="button" class="secondary-btn" id="cancel-dialog">Cancel</button><button type="submit" class="primary-btn" id="save-transaction">Save transaction</button></div>
+    </form>
+  </dialog>
+  <dialog id="limit-dialog" class="transaction-dialog" aria-labelledby="limit-dialog-title">
+    <form id="limit-form" novalidate>
+      <div class="dialog-heading"><div><p class="eyebrow">MONEYWISE PLANNER</p><h2 id="limit-dialog-title">Set monthly limit</h2></div><button type="button" class="close-btn" id="close-limit-dialog" aria-label="Close">×</button></div>
+      <label id="limit-category-wrap" hidden>Expense category<select id="limit-category"></select></label>
+      <label id="limit-amount-label">Monthly spending limit (₹)<input id="limit-amount" type="number" min="0.01" step="0.01" inputmode="decimal" placeholder="e.g. 3000"></label>
+      <p class="form-error" id="limit-error" role="alert"></p>
+      <div class="dialog-actions"><button type="button" class="secondary-btn" id="cancel-limit-dialog">Cancel</button><button type="submit" class="primary-btn">Save limit</button></div>
+    </form>
+  </dialog>
+  <dialog id="help-dialog" class="transaction-dialog" aria-labelledby="help-title">
+    <div class="help-content">
+      <div class="dialog-heading"><div><p class="eyebrow">MONEYWISE GUIDE</p><h2 id="help-title">Features & how to use MoneyWise</h2></div><button type="button" class="close-btn" id="close-help" aria-label="Close">×</button></div>
+      <div class="help-scroll">
+        <section><h3>1. Record your money</h3><p>Choose Add transaction, select Money in or Money out, choose a category, enter the amount and date, then save. Edit or delete an entry from Transaction history. You can undo a deletion for a few seconds.</p></section>
+        <section><h3>2. Understand your limits</h3><p><b>Overall monthly limit</b> covers all expenses combined. <b>Category-specific limits</b> are separate optional limits for individual categories such as Shopping or Travel. Setting one does not automatically set the other.</p></section>
+        <section><h3>3. Alerts</h3><p>MoneyWise warns you when a new expense takes a monthly or category limit to 80% or above, and shows a stronger warning when it crosses 100%. Alerts appear in custom pop-ups when a limit is reached; open the bell at any time for current smart insights.</p></section>
+        <section><h3>4. Reports & goals</h3><p>Use the weekly and monthly report, spending chart, savings goal and MoneyWise Coach to understand your recorded activity. Figures are based only on entries you add.</p></section>
+        <section><h3>5. Backup & transfer</h3><p>Use Backup JSON to export all transactions, goals and limits. Transfer that file to another device and choose Restore backup there. Restoring replaces the receiving device's current MoneyWise data, so back it up first.</p></section>
+        <section><h3>6. Privacy & storage</h3><p>Your records are stored in this browser on this device. Clearing browser data can erase them. The same website on another device has separate storage; there is no automatic cross-device sync.</p></section>
+      </div>
+      <div class="dialog-actions"><button type="button" class="primary-btn" id="done-help">Got it</button></div>
+    </div>
+  </dialog>
+  <dialog id="notice-dialog" class="transaction-dialog" aria-labelledby="notice-title">
+    <div class="help-content"><div class="dialog-heading"><h2 id="notice-title">Notifications</h2><button type="button" class="close-btn" id="close-notice" aria-label="Close notifications">×</button></div><div id="notice-body" class="notice-body"></div><div class="dialog-actions"><button type="button" class="primary-btn" id="done-notice">Got it</button></div></div>
+  </dialog>
+  <dialog id="confirm-dialog" class="transaction-dialog" aria-labelledby="confirm-title">
+    <div class="help-content"><div class="dialog-heading"><h2 id="confirm-title">Are you sure?</h2></div><p id="confirm-body" class="confirm-copy"></p><div class="dialog-actions"><button type="button" class="secondary-btn" id="confirm-cancel">Cancel</button><button type="button" class="primary-btn" id="confirm-accept">Confirm</button></div></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"><span id="toast-message"></span><button type="button" id="toast-action" hidden>Undo</button></div>
+  <script>
+const CATEGORIES = {
+  income: ["Pocket money", "Gifts", "Other income"],
+  expense: ["Food and snacks", "Travel", "Books and stationery", "Entertainment", "Shopping", "Other"]
+};
+const COLORS = ["#8a70dc","#f0b64e","#55b994","#e77f91","#6eadd6","#b28acb","#e69c61","#8a9aaf"];
+const STORAGE_KEY = "moneywise_v1";
+let transactions = [];
+let goal = null;
+let monthlyBudget = null;
+let categoryBudgets = {};
+let editingId = null;
+let limitMode = "monthly";
+let toastTimer;
+let coachTopic="auto";
+let confirmAction=null;
+
+const $ = (id) => document.getElementById(id);
+const money = (n) => new Intl.NumberFormat("en-IN", {style:"currency", currency:"INR", maximumFractionDigits:2}).format(Number(n)||0);
+const todayISO = () => {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+};
+const validISODate = (s) => { if (!/^\d{4}-\d{2}-\d{2}$/.test(s)) return false; const [y,m,d]=s.split("-").map(Number); const date=new Date(y,m-1,d); return date.getFullYear()===y && date.getMonth()===m-1 && date.getDate()===d; };
+const safeText = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+const dayNumber=s=>Date.parse(s+"T00:00:00Z")/86400000;
+const daysUntil=s=>dayNumber(s)-dayNumber(todayISO());
+const MAX_AMOUNT=9999999.99;
+const isMoney=n=>Number.isFinite(Number(n))&&Number(n)>=.01&&Number(n)<=MAX_AMOUNT&&Math.abs(Number(n)*100-Math.round(Number(n)*100))<.00001;
+const roundMoney=n=>Math.round(n*100)/100;
+const sumMoney=rows=>rows.reduce((total,t)=>total+Math.round(t.amount*100),0)/100;
+const dailyMoney=(remaining,days)=>Math.ceil(Math.round(remaining*100)/days)/100;
+const localDateOffset=days=>{const d=new Date();d.setDate(d.getDate()+days);return [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-");};
+function newId(){return globalThis.crypto?.randomUUID?.()||Date.now()+"-"+Math.random().toString(16).slice(2);}
+function stateSnapshot(){return {transactions:transactions.slice(),goal:goal?{...goal}:null,monthlyBudget,categoryBudgets:{...categoryBudgets}};}
+function applyState(s){transactions=s.transactions;goal=s.goal;monthlyBudget=s.monthlyBudget;categoryBudgets=Object.assign(Object.create(null),s.categoryBudgets);}
+function cleanState(saved){
+  if(!saved||typeof saved!=="object")throw new Error("Invalid saved data.");
+  const records=Array.isArray(saved.transactions)?saved.transactions:[];
+  const ids=new Set();
+  const clean=records.map(t=>{
+    if(!t||!validISODate(t.date)||t.date>todayISO()||!["income","expense"].includes(t.type)||!isMoney(t.amount)||!CATEGORIES[t.type].includes(t.category))throw new Error("A transaction has an invalid date, category or amount.");
+    let id=String(t.id||"");
+    if(!/^[a-zA-Z0-9-]{1,100}$/.test(id)||ids.has(id))id=newId();
+    ids.add(id);
+    return {id,date:t.date,type:t.type,category:t.category,amount:roundMoney(Number(t.amount)),note:String(t.note??"").slice(0,80),createdAt:Number(t.createdAt)||Date.now()};
+  });
+  let g=null;
+  if(saved.goal!=null){const x=saved.goal;if(typeof x.name!=="string"||!x.name.trim()||x.name.trim().length>50||!isMoney(x.target)||!validISODate(x.date))throw new Error("The savings goal is invalid.");g={name:x.name.trim(),target:roundMoney(Number(x.target)),date:x.date};}
+  const budget=saved.monthlyBudget==null?null:Number(saved.monthlyBudget);
+  if(budget!==null&&!isMoney(budget))throw new Error("Invalid monthly limit.");
+  const cats=Object.create(null);
+  for(const c of CATEGORIES.expense){const v=saved.categoryBudgets?.[c];if(v!=null){if(!isMoney(v))throw new Error("Invalid category limit.");cats[c]=roundMoney(Number(v));}}
+  return {transactions:clean,goal:g,monthlyBudget:budget,categoryBudgets:cats};
+}
+
+function loadData(){
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    const saved = raw ? JSON.parse(raw) : {};
+    applyState(cleanState(saved));
+  } catch (error) {
+    console.error("MoneyWise could not read saved data:", error);
+    transactions = []; goal = null; monthlyBudget = null; categoryBudgets = {};
+    showToast("Saved data could not be read. Check browser storage settings.");
+  }
+}
+function saveData(){
+  try {
+    const payload = JSON.stringify({transactions, goal, monthlyBudget, categoryBudgets});
+    localStorage.setItem(STORAGE_KEY, payload);
+    // Verify the write rather than assuming the browser accepted it.
+    if (localStorage.getItem(STORAGE_KEY) !== payload) throw new Error("Storage verification failed");
+    return true;
+  } catch (error) {
+    console.error("MoneyWise could not save data:", error);
+    showToast("Save failed. Your browser may be blocking local storage.");
+    return false;
+  }
+}
+function totals(){
+  const income = sumMoney(transactions.filter(t=>t.type==="income"));
+  const expense = sumMoney(transactions.filter(t=>t.type==="expense"));
+  return {income, expense, balance:roundMoney(income-expense)};
+}
+function showToast(message,action=null){
+  $("toast-message").textContent=message;
+  const el=$("toast"),btn=$("toast-action");
+  btn.hidden=!action;btn.onclick=action?()=>{el.classList.remove("show");action();}:null;
+  el.classList.add("show");clearTimeout(toastTimer);
+  toastTimer=setTimeout(()=>{el.classList.remove("show");btn.hidden=true;btn.onclick=null;},action?8000:4200);
+}
+function showNotice(title,messages,asInsights=false){
+  $("notice-title").textContent=title;
+  const body=$("notice-body");body.replaceChildren();
+  if(asInsights)body.innerHTML=$("smart-alerts").innerHTML;
+  else for(const message of messages){const item=document.createElement("div");item.className="alert-item";const copy=document.createElement("p");copy.textContent=message;item.append(copy);body.append(item);}
+  if(!$("notice-dialog").open)$("notice-dialog").showModal();
+}
+function askConfirm(title,body,action,label="Confirm"){
+  $("confirm-title").textContent=title;$("confirm-body").textContent=body;$("confirm-accept").textContent=label;confirmAction=action;
+  if(!$("confirm-dialog").open)$("confirm-dialog").showModal();
+}
+function setGoalForm(){
+  $("goal-name").value=goal?.name||"";$("goal-target").value=goal?.target??"";$("goal-date").value=goal?.date||"";
+  $("remove-goal").hidden=!goal;$("goal-error").textContent="";previewGoal();
+}
+function previewGoal(){
+  const target=Number($("goal-target").value),date=$("goal-date").value,out=$("goal-preview");
+  if(!isMoney(target)||!validISODate(date)){out.textContent="Enter a target and date to preview your daily savings plan.";return;}
+  const saved=Math.min(Math.max(0,totals().balance),target),remaining=roundMoney(Math.max(0,target-saved)),days=daysUntil(date);
+  out.textContent=remaining===0?"Your current recorded balance already covers this target!":days>0?money(remaining)+" left · "+money(dailyMoney(remaining,days))+" per day for "+days+" days.":days===0?money(remaining)+" still needed today.":"Choose a target date today or later.";
+}
+
+function updateCategoryOptions(){
+  const type = document.querySelector('input[name="type"]:checked').value;
+  const select=$("transaction-category");
+  const previous=select.value;
+  select.innerHTML=CATEGORIES[type].map(c=>`<option value="${safeText(c)}">${safeText(c)}</option>`).join("");
+  if(CATEGORIES[type].includes(previous)) select.value=previous;
+}
+
+function renderBudget(){
+  const now = todayISO().slice(0,7);
+  const spent = transactions.filter(t=>t.type==="expense" && t.date.slice(0,7)===now)
+    .reduce((sum,t)=>sum+t.amount,0);
+  $("budget-spent").innerHTML = `${money(spent)} <span>spent this month</span>`;
+  $("remove-budget").hidden=!monthlyBudget;
+  const fill=$("budget-progress");
+  if(!monthlyBudget){
+    fill.style.width="0%"; fill.classList.remove("over-budget");
+    $("budget-percent").textContent="No limit set";
+    $("budget-remaining").textContent="—";
+    $("budget-caption").textContent="Set a monthly limit to keep your spending in view.";
+    $("set-budget").textContent="＋ Set monthly limit";
+    return;
+  }
+  const pct=spent/monthlyBudget*100;
+  const capped=Math.min(100,pct);
+  fill.style.width=capped+"%";
+  fill.classList.toggle("over-budget",pct>100);
+  $("budget-percent").textContent=`${Math.round(pct)}% of your limit`;
+  $("budget-remaining").textContent=spent>monthlyBudget?`${money(spent-monthlyBudget)} over`:`${money(monthlyBudget-spent)} left`;
+  $("budget-caption").textContent=pct>100?"You've passed your monthly limit. Review your recent spending.":pct>=80?"You're getting close to your monthly limit.":"You're within your monthly spending limit. Keep it up!";
+  $("set-budget").textContent="✎ Edit monthly limit";
+}
+
+
+function renderReportsAndCategoryBudgets(){
+  const today=new Date(todayISO()+"T00:00:00");
+  const weekStart=new Date(today);weekStart.setDate(weekStart.getDate()-6);
+  const localKey=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+  const inRange=(t,start,end)=>t.date>=localKey(start)&&t.date<=localKey(end);
+  const weekExpenses=transactions.filter(t=>t.type==="expense"&&inRange(t,weekStart,today)).reduce((a,t)=>a+t.amount,0);
+  const monthKey=todayISO().slice(0,7);
+  const monthItems=transactions.filter(t=>t.date.slice(0,7)===monthKey);
+  const monthExpenses=monthItems.filter(t=>t.type==="expense").reduce((a,t)=>a+t.amount,0);
+  const monthIncome=monthItems.filter(t=>t.type==="income").reduce((a,t)=>a+t.amount,0);
+  $("week-expense").textContent=money(weekExpenses);
+  $("week-range").textContent=`${weekStart.toLocaleDateString("en-IN",{day:"numeric",month:"short"})} – ${today.toLocaleDateString("en-IN",{day:"numeric",month:"short"})}`;
+  $("month-expense").textContent=money(monthExpenses);
+  $("month-range").textContent=today.toLocaleDateString("en-IN",{month:"long",year:"numeric"});
+  $("month-income").textContent=money(monthIncome);
+  $("month-net").textContent=money(roundMoney(monthIncome-monthExpenses));
+  const week=Array.from({length:7},(_,i)=>{const date=localDateOffset(i-6);const rows=transactions.filter(t=>t.date===date);return {date,income:sumMoney(rows.filter(t=>t.type==="income")),expense:sumMoney(rows.filter(t=>t.type==="expense"))};});
+  const max=Math.max(1,...week.flatMap(d=>[d.income,d.expense]));
+  $("weekly-trend").innerHTML=week.map(d=>{const label=new Date(d.date+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short"});const desc=label+": "+money(d.income)+" received, "+money(d.expense)+" spent";return '<div class="trend-day" title="'+safeText(desc)+'" aria-label="'+safeText(desc)+'"><div class="trend-bars"><span class="trend-in" style="height:'+d.income/max*100+'%"></span><span class="trend-out" style="height:'+d.expense/max*100+'%"></span></div>'+label.split(" ")[0]+'</div>';}).join("");
+
+  const expenseCats=[...new Set([...CATEGORIES.expense,...transactions.filter(t=>t.type==="expense").map(t=>t.category)])];
+  $("category-budget-list").innerHTML=expenseCats.map(cat=>{
+    const spent=transactions.filter(t=>t.type==="expense"&&t.category===cat&&t.date.slice(0,7)===monthKey).reduce((a,t)=>a+t.amount,0);
+    const limit=Number(categoryBudgets[cat])||0;
+    const pct=limit?Math.min(100,spent/limit*100):0;
+    const status=limit&&spent>limit?` · ${money(spent-limit)} over limit`:"";
+    return `<div class="category-budget-row"><div><strong>${safeText(cat)}</strong><small>${limit?`${money(spent)} of ${money(limit)} this month${status}`:`${money(spent)} spent · no limit`}</small></div><div class="category-budget-actions"><button type="button" data-budget-edit="${safeText(cat)}">${limit?"Edit":"Set"}</button>${limit?`<button type="button" data-budget-clear="${safeText(cat)}" aria-label="Remove ${safeText(cat)} limit">×</button>`:""}</div><div class="category-budget-track"><span style="width:${pct}%;${limit&&spent>limit?"background:#e16e79":""}"></span></div></div>`;
+  }).join("");
+}
+
+function getNoSpendStreak(){
+  if(!transactions.length) return 0;
+  const expenseDates=new Set(transactions.filter(t=>t.type==="expense").map(t=>t.date));
+  const firstTrackedDate=transactions.map(t=>t.date).sort()[0];
+  let streak=0;
+  const cursor=new Date(todayISO()+"T00:00:00");
+  // Today is included; an expense today resets the current streak.
+  if(expenseDates.has(todayISO())) return 0;
+  for(let i=0;i<366;i++){
+    const key=`${cursor.getFullYear()}-${String(cursor.getMonth()+1).padStart(2,"0")}-${String(cursor.getDate()).padStart(2,"0")}`;
+    if(key<firstTrackedDate || expenseDates.has(key)) break;
+    streak++;
+    cursor.setDate(cursor.getDate()-1);
+  }
+  return streak;
+}
+function renderRewards(){
+  const streak=getNoSpendStreak();
+  $("streak-number").innerHTML=`${streak} <span>day${streak===1?"":"s"}</span>`;
+  $("streak-copy").textContent=streak===0?(transactions.length?"An expense is recorded today. Your next no-spend day can start a fresh streak.":"Add your first entry to begin tracking."):`You've recorded ${streak} consecutive day${streak===1?"":"s"} without expenses. Nice tracking habit!`;
+  const dots=[];
+  for(let i=6;i>=0;i--){
+    const d=new Date(todayISO()+"T00:00:00");d.setDate(d.getDate()-i);
+    const key=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+    const hasSpend=transactions.some(t=>t.type==="expense"&&t.date===key);
+    const tracked=transactions.some(t=>t.date<=key);
+    dots.push(`<div class="streak-day ${!tracked?"":hasSpend?"spent":"clear"}" title="${key}: ${!tracked?"not tracked":hasSpend?"expense recorded":"no expense recorded"}">${d.toLocaleDateString("en-IN",{weekday:"short"}).slice(0,1)}</div>`);
+  }
+  $("streak-dots").innerHTML=dots.join("");
+  const expenseCount=transactions.filter(t=>t.type==="expense").length;
+  const balance=Math.max(0,totals().balance);
+  const progress=goal?Math.min(100,balance/goal.target*100):0;
+  const badges=[
+    ["🌱","First step","Add your first transaction",transactions.length>=1],
+    ["🧾","Record keeper","Record 10 transactions",transactions.length>=10],
+    ["🔥","3-day tracker","Reach a 3-day no-spend streak",streak>=3],
+    ["✨","7-day tracker","Reach a 7-day no-spend streak",streak>=7],
+    ["🎯","Goal setter","Create a savings goal",!!goal],
+    ["🏁","Halfway there","Reach 50% of your savings goal",!!goal&&progress>=50],
+    ["🏆","Goal achiever","Reach 100% of your savings goal",!!goal&&progress>=100],
+    ["🪙","Mindful tracker","Record 5 expense entries",expenseCount>=5]
+  ];
+  $("badge-grid").innerHTML=badges.map(([icon,name,desc,earned])=>`<div class="milestone ${earned?"earned":"locked"}"><span class="milestone-icon">${icon}</span><div><strong>${name} ${earned?"✓":"🔒"}</strong><small>${desc}</small></div></div>`).join("");
+}
+function renderCoach(){
+  const t=totals();
+  const expenses=transactions.filter(x=>x.type==="expense");
+  const now=todayISO().slice(0,7);
+  const monthSpend=expenses.filter(x=>x.date.slice(0,7)===now).reduce((s,x)=>s+x.amount,0);
+  const recent=expenses.filter(x=>x.date<=todayISO()).sort((a,b)=>b.date.localeCompare(a.date))[0];
+  const groups=Object.create(null);expenses.forEach(x=>groups[x.category]=(groups[x.category]||0)+x.amount);
+  const biggest=Object.entries(groups).sort((a,b)=>b[1]-a[1])[0];
+  let message;
+  if(coachTopic==="goal"){
+    const remaining=goal?roundMoney(Math.max(0,goal.target-Math.max(0,t.balance))):0,days=goal?daysUntil(goal.date):0;
+    message=!goal?"Create a savings goal to calculate a daily plan.":remaining===0?"Your current recorded balance covers your goal.":days>0?"You need <strong>"+money(remaining)+"</strong> more for "+safeText(goal.name)+". That is <strong>"+money(dailyMoney(remaining,days))+"</strong> per day for "+days+" days.":money(remaining)+" is still needed. Review your target date.";
+  }else if(coachTopic==="budget"){
+    message=!monthlyBudget?"Set an overall monthly spending limit to compare your spending with your plan.":"You've used <strong>"+Math.round(monthSpend/monthlyBudget*100)+"%</strong> of this month's limit. "+(monthSpend>monthlyBudget?money(monthSpend-monthlyBudget)+" over":money(monthlyBudget-monthSpend)+" remaining")+". Review upcoming expenses before optional purchases.";
+  }else if(coachTopic==="spending"){
+    message=biggest?"<strong>"+safeText(biggest[0])+"</strong> accounts for "+Math.round(biggest[1]/t.expense*100)+"% of your recorded spending ("+money(biggest[1])+"). Review your entries for patterns.":"No expenses recorded yet. Add an expense to see a spending breakdown.";
+
+  }else if(!transactions.length){
+    message="Start by adding your pocket money or your first expense. Once there is some activity, I can suggest a next step using your own records.";
+  }else if(t.balance<0){
+    message=`Your recorded expenses are higher than your recorded income by <strong>${money(Math.abs(t.balance))}</strong>. Review your recent entries and check whether any category can be planned differently.`;
+  }else if(goal){
+    const saved=Math.min(Math.max(0,t.balance),goal.target);
+    const remaining=Math.max(0,goal.target-saved);
+    const days=daysUntil(goal.date);
+    if(remaining===0) message=`You've reached the recorded balance needed for <strong>${safeText(goal.name)}</strong>. You could set a new goal or keep tracking your spending.`;
+    else if(days<=0) message="Your goal still needs "+money(remaining)+". The deadline is today or has passed. Review its date.";
+    else message=`For <strong>${safeText(goal.name)}</strong>, about <strong>${money(dailyMoney(remaining,days))} per day</strong> would be needed to reach your target by ${new Date(goal.date+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short"})}, based on your current recorded balance.`;
+  }else if(monthlyBudget&&monthSpend/monthlyBudget>=.8){
+    message=`You've used <strong>${Math.round(monthSpend/monthlyBudget*100)}%</strong> of this month's spending limit. You have <strong>${money(Math.max(0,monthlyBudget-monthSpend))}</strong> left. Consider checking upcoming plans before making optional purchases.`;
+  }else if(biggest){
+    message=`Your largest recorded expense category is <strong>${safeText(biggest[0])}</strong> at <strong>${money(biggest[1])}</strong>. Try reviewing those entries to see whether any spending is planned or recurring.`;
+  }else if(recent){
+    message=`Your latest recorded expense is dated <strong>${new Date(recent.date+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short"})}</strong>. Keep adding entries so your spending picture stays useful.`;
+  }else{
+    message="You have recorded income but no expenses yet. Add expenses when they happen to get a more balanced picture.";
+  }
+  $("coach-message").innerHTML=message;
+}
+
+function renderDashboard(){
+  const t=totals();
+  $("balance-value").textContent=money(t.balance);
+  $("income-value").textContent=money(t.income);
+  $("expense-value").textContent=money(t.expense);
+  if(goal){
+    const saved=Math.min(Math.max(0,t.balance),goal.target);
+    const pct=Math.min(100,Math.floor(saved/goal.target*100));
+    $("savings-value").textContent=`${pct}%`;
+    $("savings-foot").textContent=`${money(saved)} of ${money(goal.target)} estimated`;
+  } else {
+    $("savings-value").textContent="—";
+    $("savings-foot").textContent="Set a goal to begin";
+  }
+  renderChart(t.expense);
+  renderBudget();
+  renderReportsAndCategoryBudgets();
+  renderRewards();
+  renderCoach();
+  renderGoalSummary();
+  renderAlerts(t);
+}
+function renderChart(totalExpense){
+  const groups=Object.create(null);
+  transactions.filter(t=>t.type==="expense").forEach(t=>groups[t.category]=(groups[t.category]||0)+t.amount);
+  const entries=Object.entries(groups).sort((a,b)=>b[1]-a[1]);
+  $("donut-total").textContent=money(totalExpense);
+  if(!entries.length){
+    $("donut-chart").style.background="conic-gradient(#eeeaf5 0 100%)";
+    $("chart-legend").innerHTML='<p class="empty-copy">Your category breakdown will appear here.</p>'; return;
+  }
+  let cursor=0;
+  const segments=entries.map(([name,value],i)=>{
+    const start=cursor; cursor+=value/totalExpense*100;
+    return `${COLORS[i%COLORS.length]} ${start}% ${cursor}%`;
+  });
+  $("donut-chart").style.background=`conic-gradient(${segments.join(",")})`;
+  $("chart-legend").innerHTML=entries.map(([name,value],i)=>`
+    <div class="legend-item"><div class="legend-name"><span class="legend-dot" style="background:${COLORS[i%COLORS.length]}"></span><span>${safeText(name)}</span></div><span class="legend-value">${money(value)} · ${Math.round(value/totalExpense*100)}%</span></div>`).join("");
+}
+function renderGoalSummary(){
+  if(!goal){
+    $("summary-goal-name").textContent="No goal set yet";
+    $("summary-goal-amount").textContent="Set a target to get started.";
+    $("summary-progress").style.width="0%";
+    $("goal-progress-track").setAttribute("aria-valuenow","0");$("goal-deadline").textContent="";
+    $("summary-progress-percent").textContent="0% saved";
+    $("summary-progress-remaining").textContent="₹0 to go";
+    return;
+  }
+  const balance=Math.max(0,totals().balance);
+  const saved=Math.min(balance,goal.target);
+  const pct=Math.min(100,saved/goal.target*100);
+  $("summary-goal-name").textContent=goal.name;
+  $("summary-goal-amount").textContent=`${money(saved)} saved of ${money(goal.target)}`;
+  $("summary-progress").style.width=pct+"%";
+  $("summary-progress-percent").textContent=`${Math.floor(pct)}% saved`;
+  $("summary-progress-remaining").textContent=`${money(Math.max(0,goal.target-saved))} to go`;
+  $("goal-progress-track").setAttribute("aria-valuenow",String(Math.floor(pct)));
+  const days=daysUntil(goal.date);
+  $("goal-deadline").textContent="Target: "+new Date(goal.date+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"})+" · "+(days>0?days+" days left":days===0?"Due today":"Deadline passed")+" · Estimated using available balance";
+}
+function renderAlerts(t){
+  const alerts=[];
+  if(goal){
+    const remaining=Math.max(0,goal.target-Math.max(0,t.balance));
+    const now=new Date(todayISO()+"T00:00:00");
+    const deadline=new Date(goal.date+"T00:00:00");
+    const days=daysUntil(goal.date);
+    if(remaining===0) alerts.push(["Goal reached!",`Your available balance covers your ${safeText(goal.name)} target. Great work!`]);
+    else if(days>0) alerts.push(["Your daily savings plan",`Save ${money(dailyMoney(remaining,days))} a day to reach your goal in ${days} day${days===1?"":"s"}.`]);
+    else if(days===0) alerts.push(["Your goal deadline is today",`${money(remaining)} is still needed to reach your target.`]);
+    else alerts.push(["Your goal deadline has passed",`${money(remaining)} is still needed. Consider updating your target date.`]);
+  } else alerts.push(["Set a savings goal","Choose an amount and target date to get a daily savings recommendation."]);
+  const expenses=transactions.filter(t=>t.type==="expense");
+  const total=expenses.reduce((s,t)=>s+t.amount,0);
+  const today=new Date(todayISO()+"T00:00:00");
+  const sevenDaysAgo=new Date(today); sevenDaysAgo.setDate(sevenDaysAgo.getDate()-6);
+  const weeklyTotal=expenses.filter(t=>{const d=new Date(t.date+"T00:00:00");return d>=sevenDaysAgo&&d<=today;}).reduce((s,t)=>s+t.amount,0);
+  alerts.push(["Your last 7 days",weeklyTotal>0?`You recorded ${money(weeklyTotal)} in expenses across the last 7 days, including today and the 6 days before it.`:"No expenses have been recorded in the last seven days."]);
+  if(total>0){
+    const groups=Object.create(null); expenses.forEach(t=>groups[t.category]=(groups[t.category]||0)+t.amount);
+    const [category,amount]=Object.entries(groups).sort((a,b)=>b[1]-a[1])[0];
+    const share=Math.round(amount/total*100);
+    alerts.push([`${category} is ${share}% of your spending`,`${money(amount)} of your ${money(total)} recorded expenses are in this category.`]);
+  } else alerts.push(["Your spending breakdown is waiting","Record an expense to see which category takes the biggest share of your spending."]);
+  const recent=transactions.filter(t=>t.type==="expense" && t.date<=todayISO()).sort((a,b)=>b.date.localeCompare(a.date))[0];
+  if(recent){
+    const days=dayNumber(todayISO())-dayNumber(recent.date);
+    if(days>=3) alerts.push(["It's been a little while",`Your latest recorded expense was ${days} days ago. Add new entries to keep your picture up to date.`]);
+  }
+  if(t.balance<0)alerts.push(["Balance below zero","Recorded expenses exceed income by "+money(-t.balance)+". Review your entries."]);
+  if(monthlyBudget&&monthlyExpenseTotal(transactions)>=monthlyBudget*.8){const spent=monthlyExpenseTotal(transactions);alerts.push(["Monthly limit", "You have used "+Math.round(spent/monthlyBudget*100)+"% of the overall limit. "+(spent>monthlyBudget?money(spent-monthlyBudget)+" over.":money(monthlyBudget-spent)+" remaining.")]);}
+  for(const cat of CATEGORIES.expense){const limit=categoryBudgets[cat],spent=categoryExpenseTotal(transactions,cat);if(limit&&spent>=limit*.8)alerts.push([safeText(cat)+" limit","You have used "+Math.round(spent/limit*100)+"% of this category limit."]);}
+  $("notification-count").textContent=String(alerts.length);
+  $("smart-alerts").innerHTML=alerts.map(([title,body])=>`<div class="alert-item"><span class="alert-bullet">✦</span><div><strong>${title}</strong><p>${body}</p></div></div>`).join("");
+  if(goal){
+    const remaining=Math.max(0,goal.target-Math.max(0,t.balance));
+    const days=daysUntil(goal.date);
+    $("goal-status").textContent=remaining===0?"You've reached your target based on your current balance!":days>0?`You need to set aside about ${money(dailyMoney(remaining,days))} per day for ${days} days.`:`Your target date has arrived or passed. You can update it anytime.`;
+  } else $("goal-status").textContent="Set a goal to see your savings plan.";
+}
+function renderFilters(){
+  const select=$("category-filter");
+  const selected=select.value;
+  const all=[...new Set(transactions.map(t=>t.category))].sort();
+  select.innerHTML='<option value="">All categories</option>'+all.map(c=>`<option value="${safeText(c)}">${safeText(c)}</option>`).join("");
+  select.value=all.includes(selected)?selected:"";
+}
+function renderTransactions(){
+  renderFilters();
+  const query=$("search-input").value.trim().toLowerCase();
+  const category=$("category-filter").value;
+  const from=$("date-from").value;
+  const to=$("date-to").value;
+  $("filter-error").textContent=from&&to&&from>to?"Start date must be on or before end date.":"";
+  let rows=transactions.filter(t=>{
+    const matchesText=!query || `${t.note} ${t.category} ${t.type}`.toLowerCase().includes(query);
+    return matchesText && (!category||t.category===category) && (!from||t.date>=from) && (!to||t.date<=to);
+  }).sort((a,b)=>b.date.localeCompare(a.date)||b.createdAt-a.createdAt);
+  $("transaction-rows").innerHTML=rows.length?rows.map(t=>`
+    <tr><td>${safeText(t.note||t.category)}</td><td>${new Date(t.date+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"})}</td><td><span class="category-tag">${safeText(t.category)}</span></td><td class="${t.type==="income"?"amount-income":"amount-expense"}">${t.type==="income"?"+":"−"}${money(t.amount)}</td><td><div class="row-actions"><button class="icon-btn" data-edit="${safeText(t.id)}" aria-label="Edit transaction">Edit</button><button class="icon-btn" data-delete="${safeText(t.id)}" aria-label="Delete transaction">Delete</button></div></td></tr>`).join(""):'<tr><td colspan="5" class="empty-row">No matching transactions found.</td></tr>';
+  $("result-count").textContent=rows.length+" of "+transactions.length+" transactions";
+  $("filtered-totals").textContent="Visible entries: "+money(sumMoney(rows.filter(t=>t.type==="income")))+" received · "+money(sumMoney(rows.filter(t=>t.type==="expense")))+" spent";
+}
+function renderAll(){
+  renderDashboard();
+  renderTransactions();
+  previewGoal();
+  $("welcome-strip").hidden=transactions.length>0||!!goal;
+}
+function openDialog(id=null){
+  editingId=id;
+  $("transaction-form").reset();
+  $("transaction-error").textContent="";
+  $("dialog-title").textContent=id?"Edit transaction":"Add transaction";
+  $("save-transaction").textContent=id?"Save changes":"Save transaction";
+  const existing=transactions.find(t=>t.id===id);
+  document.querySelector(`input[name="type"][value="${existing?.type||"income"}"]`).checked=true;
+  updateCategoryOptions();
+  $("transaction-date").value=existing?.date||todayISO();
+  $("transaction-category").value=existing?.category||CATEGORIES.income[0];
+  $("transaction-amount").value=existing?.amount??"";
+  $("transaction-note").value=existing?.note||"";
+  $("transaction-dialog").showModal();
+}
+function closeDialog(){$("transaction-dialog").close();editingId=null;}
+function monthlyExpenseTotal(list){const key=todayISO().slice(0,7);return sumMoney(list.filter(t=>t.type==="expense"&&t.date.slice(0,7)===key));}
+function categoryExpenseTotal(list,category){const key=todayISO().slice(0,7);return sumMoney(list.filter(t=>t.type==="expense"&&t.category===category&&t.date.slice(0,7)===key));}
+function showLimitWarnings(previousList){
+  const current=transactions;
+  const notices=[];
+  const beforeAll=monthlyExpenseTotal(previousList), afterAll=monthlyExpenseTotal(current);
+  if(monthlyBudget){
+    const before=beforeAll/monthlyBudget, after=afterAll/monthlyBudget;
+    if(before<1 && after>=1) notices.push(`Overall monthly limit reached: you have spent ${money(afterAll)} against ${money(monthlyBudget)} (${afterAll>monthlyBudget?money(afterAll-monthlyBudget)+" over":"at limit"}).`);
+    else if(before<0.8 && after>=0.8) notices.push(`Overall monthly limit alert: you have used ${Math.round(after*100)}% of your ${money(monthlyBudget)} limit.`);
+  }
+  const touched=[...new Set(current.filter(t=>t.type==="expense"&&t.date.slice(0,7)===todayISO().slice(0,7)).map(t=>t.category))];
+  touched.forEach(cat=>{
+    const limit=Number(categoryBudgets[cat])||0;if(!limit)return;
+    const before=categoryExpenseTotal(previousList,cat)/limit,after=categoryExpenseTotal(current,cat)/limit;
+    if(before<1&&after>=1)notices.push(`${cat} limit reached: ${money(categoryExpenseTotal(current,cat))} spent against ${money(limit)} (${categoryExpenseTotal(current,cat)>limit?money(categoryExpenseTotal(current,cat)-limit)+" over":"at limit"}).`);
+    else if(before<0.8&&after>=0.8)notices.push(`${cat} category alert: you have used ${Math.round(after*100)}% of your ${money(limit)} limit.`);
+  });
+  if(notices.length){showNotice("Spending limit alert",notices);return true;}return false;
+}
+function saveTransaction(event){
+  event.preventDefault();
+  const errorEl=$("transaction-error");
+  errorEl.textContent="";
+  const date=$("transaction-date").value;
+  const type=document.querySelector('input[name="type"]:checked')?.value;
+  const category=$("transaction-category").value;
+  const rawAmount=$("transaction-amount").value.trim();
+  const amount=Number(rawAmount);
+  const note=$("transaction-note").value.trim();
+  if(!validISODate(date)){errorEl.textContent="Please choose a valid transaction date.";return;}
+  if(date>todayISO()){errorEl.textContent="Choose today or an earlier date. Future transactions cannot be recorded yet.";return;}
+  if(!type || !CATEGORIES[type] || !CATEGORIES[type].includes(category)){errorEl.textContent="Please choose a valid transaction type and category.";return;}
+  if(!isMoney(rawAmount)){errorEl.textContent="Enter ₹0.01–₹99,99,999.99, with at most two decimal places.";return;}
+  const previous=transactions.slice();
+  const wasEditing=Boolean(editingId);
+  const record={id:editingId||newId(),date,type,category,amount:Math.round(amount*100)/100,note,createdAt:wasEditing?(transactions.find(t=>t.id===editingId)?.createdAt||Date.now()):Date.now()};
+  if(wasEditing){
+    const index=transactions.findIndex(t=>t.id===editingId);
+    if(index<0){errorEl.textContent="This transaction could not be found. Close and try again.";return;}
+    transactions[index]=record;
+  } else transactions.push(record);
+  if(!saveData()){
+    transactions=previous;
+    errorEl.textContent="The browser did not save this transaction. Check storage permissions and try again.";
+    return;
+  }
+  closeDialog();
+  renderAll();
+  showToast(wasEditing?"Transaction updated and saved":"Transaction recorded and saved");
+  const warned=record.type==="expense"&&record.date.slice(0,7)===todayISO().slice(0,7)&&showLimitWarnings(previous);
+  const before=roundMoney(sumMoney(previous.filter(t=>t.type==="income"))-sumMoney(previous.filter(t=>t.type==="expense")));
+  if(!warned&&goal&&before<goal.target&&totals().balance>=goal.target)showNotice("Goal achieved! 🎉",["Your recorded balance now covers your "+goal.name+" target."]);
+  else if(!warned&&before>=0&&totals().balance<0)showNotice("Balance check",["Recorded expenses now exceed recorded money received. Check for missing income or review the entries."]);
+}
+function saveGoal(event){
+  event.preventDefault();
+  const error=$("goal-error");error.textContent="";
+  const name=$("goal-name").value.trim(),target=Number($("goal-target").value),date=$("goal-date").value;
+  if(!name){error.textContent="Enter what you are saving for."; $("goal-name").focus();return;}
+  if(name.length>50){error.textContent="Keep the goal name to 50 characters or fewer.";return;}
+  if(!isMoney(target)){error.textContent="Enter a positive target amount with at most two decimal places (₹0.01–₹99,99,999.99).";$("goal-target").focus();return;}
+  if(!validISODate(date)||date<todayISO()){error.textContent="Choose a valid target date today or in the future.";$("goal-date").focus();return;}
+  const previous=goal;goal={name,target:roundMoney(target),date};
+  if(!saveData()){goal=previous;error.textContent="Your goal was not saved. Open the app in a browser window that permits local storage.";return;}
+  setGoalForm();renderAll();showToast("Savings goal saved ✓");
+  const left=roundMoney(Math.max(0,target-Math.max(0,totals().balance))),days=daysUntil(date);
+  showNotice("Goal saved! 🎯",[name+" · "+money(target)+" by "+new Date(date+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}),left===0?"Your recorded balance already covers your goal.":days>0?"Save approximately "+money(dailyMoney(left,days))+" a day to reach your target in "+days+" days.":money(left)+" is still needed today."]);
+}
+
+function loadDemo(){
+  if(transactions.length||goal||monthlyBudget||Object.keys(categoryBudgets).length){askConfirm("Load fictional demo data?","This replaces all entries, goal and limits. Back them up first if you want to keep them.",applyDemo,"Load demo");return;}applyDemo();
+}
+function applyDemo(){
+  const old=stateSnapshot();
+  const sample=[
+    ["Pocket money","income",500,"Weekly pocket money",0],
+    ["Food and snacks","expense",65,"Sandwich and juice",0],
+    ["Travel","expense",40,"Bus fare",1],
+    ["Books and stationery","expense",120,"Notebook",2],
+    ["Gifts","income",300,"Birthday gift",3],
+    ["Entertainment","expense",90,"Movie ticket",4],
+    ["Food and snacks","expense",55,"Evening snack",5]
+  ];
+  transactions=sample.map(([category,type,amount,note,days],i)=>{const d=new Date();d.setDate(d.getDate()-days);return{id:`demo-${i}`,category,type,amount,note,date:`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`,createdAt:Date.now()+i};});
+  const future=new Date();future.setDate(future.getDate()+20);
+  goal={name:"New headphones",target:2000,date:`${future.getFullYear()}-${String(future.getMonth()+1).padStart(2,"0")}-${String(future.getDate()).padStart(2,"0")}`};
+  monthlyBudget=600;categoryBudgets=Object.assign(Object.create(null),{"Food and snacks":150,"Travel":200});
+  if(!saveData()){applyState(old);return;}
+  setGoalForm();renderAll();showToast("Fictional demo data loaded ✓");
+}
+function init(){
+  loadData();
+  const hour=new Date().getHours();
+  $("today-label").textContent=new Date().toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long"}).toUpperCase();
+  document.querySelector(".topbar h1").innerHTML=(hour<12?"Good morning!":hour<17?"Good afternoon!":"Good evening!")+' <span class="wave">✦</span>';
+  $("transaction-date").value=todayISO();
+  $("transaction-date").max=todayISO();
+  $("goal-date").min=todayISO();
+  $("goal-date").value=goal?.date||"";
+  updateCategoryOptions();
+  setGoalForm();renderAll();
+  document.querySelectorAll(".nav-link").forEach(link=>link.addEventListener("click",()=>{document.querySelectorAll(".nav-link").forEach(item=>item.classList.remove("active"));link.classList.add("active");}));
+  $("open-add-top").addEventListener("click",()=>openDialog());
+  $("open-add-list").addEventListener("click",()=>openDialog());
+  $("close-dialog").addEventListener("click",closeDialog);
+  $("cancel-dialog").addEventListener("click",closeDialog);
+  $("transaction-form").addEventListener("submit",saveTransaction);
+  // Explicit click fallback: some embedded/PWA contexts do not dispatch form submit consistently.
+  $("save-transaction").addEventListener("click",event=>{event.preventDefault();saveTransaction(event);});
+  document.querySelectorAll('input[name="type"]').forEach(el=>el.addEventListener("change",updateCategoryOptions));
+  $("goal-form").addEventListener("submit",saveGoal);
+  $("save-goal").addEventListener("click",event=>{event.preventDefault();saveGoal(event);});
+  ["goal-name","goal-target","goal-date"].forEach(id=>$(id).addEventListener("input",()=>{$("goal-error").textContent="";previewGoal();}));
+  document.querySelectorAll("[data-days]").forEach(btn=>btn.addEventListener("click",()=>{$("goal-date").value=localDateOffset(Number(btn.dataset.days));previewGoal();}));
+  $("remove-goal").addEventListener("click",()=>askConfirm("Remove savings goal?","Your transactions and balance will not change.",()=>{const previous=goal;goal=null;if(!saveData()){goal=previous;return;}setGoalForm();renderAll();showToast("Goal removed");},"Remove goal"));
+  $("open-notifications").addEventListener("click",()=>showNotice("Your smart notifications",[],true));
+  ["close-notice","done-notice"].forEach(id=>$(id).addEventListener("click",()=>$("notice-dialog").close()));
+  $("confirm-cancel").addEventListener("click",()=>{$("confirm-dialog").close();confirmAction=null;});
+  $("confirm-dialog").addEventListener("cancel",()=>{confirmAction=null;});
+  $("confirm-accept").addEventListener("click",()=>{const action=confirmAction;confirmAction=null;$("confirm-dialog").close();action?.();});
+  $("demo-top").addEventListener("click",loadDemo);
+
+  ["search-input","category-filter","date-from","date-to"].forEach(id=>$(id).addEventListener(id==="search-input"?"input":"change",renderTransactions));
+  $("clear-filters").addEventListener("click",()=>{$("search-input").value="";$("category-filter").value="";$("date-from").value="";$("date-to").value="";renderTransactions();});
+  $("transaction-rows").addEventListener("click",e=>{
+    const edit=e.target.closest("[data-edit]"), del=e.target.closest("[data-delete]");
+    if(edit) openDialog(edit.dataset.edit);
+    if(del){
+      const item=transactions.find(t=>t.id===del.dataset.delete);
+      if(item)askConfirm("Delete transaction?","Remove "+money(item.amount)+" · "+(item.note||item.category)+"?",()=>{
+        const previous=transactions.slice();
+        transactions=transactions.filter(t=>t.id!==item.id);
+        if(!saveData()){transactions=previous;return;}
+        renderAll();showToast("Transaction deleted",()=>{if(transactions.some(t=>t.id===item.id))return;const before=transactions.slice();transactions.push(item);if(!saveData()){transactions=before;return;}renderAll();showToast("Transaction restored");});
+      },"Delete");
+
+    }
+  });
+  $("load-demo").addEventListener("click",loadDemo);
+  document.querySelectorAll("[data-topic]").forEach(btn=>btn.addEventListener("click",()=>{coachTopic=btn.dataset.topic;document.querySelectorAll("[data-topic]").forEach(b=>b.setAttribute("aria-pressed",String(b===btn)));renderCoach();}));
+  const limitDialog=$("limit-dialog");
+  function openLimitDialog(mode, category=""){
+    limitMode=mode;
+    $("limit-error").textContent="";
+    const categoryMode=mode==="category";
+    $("limit-category-wrap").hidden=!categoryMode;
+    $("limit-dialog-title").textContent=categoryMode?"Set category-specific limit":(monthlyBudget?"Edit overall monthly limit":"Set overall monthly limit");
+    $("limit-amount-label").firstChild.textContent=categoryMode?"Monthly category limit (₹)":"Monthly spending limit (₹)";
+    const cats=[...new Set([...CATEGORIES.expense,...transactions.filter(t=>t.type==="expense").map(t=>t.category)])];
+    $("limit-category").innerHTML=cats.map(c=>`<option value="${safeText(c)}">${safeText(c)}</option>`).join("");
+    if(category) $("limit-category").value=category;
+    const selected=$("limit-category").value;
+    $("limit-amount").value=categoryMode?(categoryBudgets[selected]||""):(monthlyBudget||"");
+    limitDialog.showModal();
+    $("limit-amount").focus();
+  }
+  function closeLimitDialog(){limitDialog.close();}
+  $("set-budget").addEventListener("click",()=>openLimitDialog("monthly"));
+  $("remove-budget").addEventListener("click",()=>askConfirm("Remove monthly limit?","Category-specific limits will stay in place.",()=>{const previous=monthlyBudget;monthlyBudget=null;if(!saveData()){monthlyBudget=previous;return;}renderAll();showToast("Monthly limit removed");},"Remove"));
+  $("limit-category").addEventListener("change",()=>{$("limit-amount").value=categoryBudgets[$("limit-category").value]||"";});
+  const handleLimitSave=event=>{
+    event.preventDefault();
+    const raw=$("limit-amount").value.trim(), value=Number(raw);
+    if(!isMoney(raw)){$("limit-error").textContent="Enter a positive limit with at most two decimal places (maximum ₹99,99,999.99).";return;}
+    const previousMonthly=monthlyBudget, previousCategories={...categoryBudgets};
+    if(limitMode==="category") categoryBudgets[$("limit-category").value]=Math.round(value*100)/100;
+    else monthlyBudget=Math.round(value*100)/100;
+    if(!saveData()){
+      monthlyBudget=previousMonthly;categoryBudgets=previousCategories;
+      $("limit-error").textContent="The limit could not be saved. Check your browser storage settings.";
+      return;
+    }
+    const savedMode=limitMode, savedCategory=$("limit-category").value, savedValue=Math.round(value*100)/100;
+    closeLimitDialog();renderAll();showToast(savedMode==="category"?"Category limit saved":"Overall monthly limit saved");
+    const spent=savedMode==="category"?categoryExpenseTotal(transactions,savedCategory):monthlyExpenseTotal(transactions);
+    if(spent>=savedValue*.8){
+      showNotice("Spending limit alert",["You've used "+Math.round(spent/savedValue*100)+"% of this "+(savedMode==="category"?savedCategory+" category":"overall monthly")+" limit.",spent>savedValue?money(spent-savedValue)+" over the limit.":spent===savedValue?"You've reached the limit.":money(savedValue-spent)+" remaining."]);
+    }
+  };
+  $("limit-form").addEventListener("submit",handleLimitSave);
+  // Explicit click fallback for the Save limit control.
+  $("limit-form").querySelector("button[type=submit]").addEventListener("click",event=>{event.preventDefault();handleLimitSave(event);});
+  $("close-limit-dialog").addEventListener("click",closeLimitDialog);
+  $("cancel-limit-dialog").addEventListener("click",closeLimitDialog);
+  $("category-budget-list").addEventListener("click",e=>{
+    const edit=e.target.closest("[data-budget-edit]"), clear=e.target.closest("[data-budget-clear]");
+    if(edit) openLimitDialog("category",edit.dataset.budgetEdit);
+    if(clear){
+      const cat=clear.dataset.budgetClear;
+      askConfirm("Remove category limit?","Remove the monthly limit for "+cat+"?",()=>{const previous={...categoryBudgets};delete categoryBudgets[cat];if(!saveData()){categoryBudgets=previous;return;}renderAll();showToast("Category limit removed");},"Remove");
+    }
+  });
+  const helpDialog=$("help-dialog");
+  $("open-help").addEventListener("click",()=>helpDialog.showModal());
+  $("close-help").addEventListener("click",()=>helpDialog.close());
+  $("done-help").addEventListener("click",()=>helpDialog.close());
+  $("theme-toggle").addEventListener("click",()=>{
+    document.body.classList.toggle("dark-mode");
+    const dark=document.body.classList.contains("dark-mode");
+    $("theme-toggle").textContent=dark?"☀":"☾";
+    $("theme-toggle").setAttribute("aria-label",dark?"Switch to light mode":"Switch to dark mode");
+    try{localStorage.setItem("moneywise_theme",dark?"dark":"light");}catch{}
+  });
+  try{
+    if(localStorage.getItem("moneywise_theme")==="dark"){
+      document.body.classList.add("dark-mode");$("theme-toggle").textContent="☀";
+      $("theme-toggle").setAttribute("aria-label","Switch to light mode");
+    }
+  }catch{}
+  $("export-data").addEventListener("click",()=>{
+    if(!transactions.length){showToast("There are no transactions to export yet.");return;}
+    const rows=[["Date","Type","Category","Amount (INR)","Note"],...transactions.map(t=>[t.date,t.type,t.category,t.amount,t.note||""])];
+    const csv=rows.map(row=>row.map(v=>'"'+(typeof v==="string"&&/^[=+@\-\t\r]/.test(v)?"'"+v:String(v)).replace(/"/g,'""')+'"').join(",")).join("\r\n");
+    const blob=new Blob(["\uFEFF"+csv],{type:"text/csv;charset=utf-8;"});
+    const url=URL.createObjectURL(blob);const a=document.createElement("a");
+    a.href=url;a.download="moneywise-transactions.csv";a.click();URL.revokeObjectURL(url);
+    showToast("Your CSV export is ready");
+  });
+  $("backup-data").addEventListener("click",()=>{
+    const payload={app:"MoneyWise",version:2,exportedAt:new Date().toISOString(),transactions,goal,monthlyBudget,categoryBudgets};
+    const blob=new Blob([JSON.stringify(payload,null,2)],{type:"application/json"});
+    const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="moneywise-backup.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);showToast("Backup file created");
+  });
+  $("restore-data").addEventListener("click",()=>$("restore-file").click());
+  $("restore-file").addEventListener("change",async e=>{
+    const file=e.target.files?.[0];if(!file)return;
+    try{
+      const data=JSON.parse(await file.text());
+      if(!data||data.app!=="MoneyWise"||!Array.isArray(data.transactions))throw new Error("This is not a valid MoneyWise backup.");
+      const clean=cleanState(data);
+      askConfirm("Restore backup?","Restore "+clean.transactions.length+" transactions? This replaces the locally saved entries, goal and limits.",()=>{
+        const old=stateSnapshot();applyState(clean);
+        if(!saveData()){applyState(old);return;}
+        setGoalForm();renderAll();showToast("Backup restored successfully");
+      },"Restore");
+    }catch(err){showToast(err.message||"Could not read this backup file.");}
+    finally{e.target.value="";}
+  });
+  $("reset-data").addEventListener("click",()=>askConfirm("Clear all local data?","This permanently removes MoneyWise entries, the goal and spending limits. Export a backup first if you want to keep them.",()=>{
+    const previous=stateSnapshot();transactions=[];goal=null;monthlyBudget=null;categoryBudgets=Object.create(null);
+    if(!saveData()){applyState(previous);return;}
+    setGoalForm();["search-input","category-filter","date-from","date-to"].forEach(id=>$(id).value="");renderAll();showToast("All local data cleared");
+  },"Clear all"));
+  window.addEventListener("focus",()=>{$("transaction-date").max=todayISO();$("goal-date").min=todayISO();renderAll();});
+}
+window.addEventListener("error",event=>{console.error("MoneyWise runtime error:",event.error||event.message); if(document.getElementById("toast")) showToast("Something went wrong. Refresh the app and try again.");});
+document.addEventListener("DOMContentLoaded",init);
+
+  </script>
+</body>
+</html>
